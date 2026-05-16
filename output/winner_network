@@ -1,0 +1,10 @@
+digraph {
+	node [fontsize=9 height=0.2 shape=circle width=0.2]
+	"Bird Y" [fillcolor=lightgray shape=box style=filled]
+	"Dist Top" [fillcolor=lightgray shape=box style=filled]
+	"Dist Bot" [fillcolor=lightgray shape=box style=filled]
+	Jump [fillcolor=lightblue style=filled]
+	"Bird Y" -> Jump [color=green penwidth=0.2012332843217432 style=solid]
+	"Dist Top" -> Jump [color=green penwidth=0.11137603354484986 style=solid]
+	"Dist Bot" -> Jump [color=red penwidth=0.41950968105318287 style=solid]
+}

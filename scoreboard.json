@@ -1,0 +1,103 @@
+{
+  "all_time_best_score": 143,
+  "all_time_best_generation": 5,
+  "all_time_best_fitness": 1777.6,
+  "sessions": [
+    {
+      "date": "2026-04-13 01:52",
+      "best_score": 14,
+      "generations": 7,
+      "best_fitness": 172.3
+    },
+    {
+      "date": "2026-04-13 02:03",
+      "best_score": 143,
+      "generations": 5,
+      "best_fitness": 1777.7
+    },
+    {
+      "date": "2026-04-13 02:19",
+      "best_score": 35,
+      "generations": 6,
+      "best_fitness": 442.5
+    },
+    {
+      "date": "2026-04-13 02:22",
+      "best_score": 11,
+      "generations": 3,
+      "best_fitness": 142.8
+    },
+    {
+      "date": "2026-04-16 21:55",
+      "best_score": 45,
+      "generations": 3,
+      "best_fitness": 564.8
+    },
+    {
+      "date": "2026-04-16 21:57",
+      "best_score": 65,
+      "generations": 4,
+      "best_fitness": 809.3
+    },
+    {
+      "date": "2026-04-16 21:57",
+      "best_score": 65,
+      "generations": 4,
+      "best_fitness": 809.3
+    },
+    {
+      "date": "2026-04-16 22:01",
+      "best_score": 0,
+      "generations": 2,
+      "best_fitness": 6.7
+    },
+    {
+      "date": "2026-04-16 22:01",
+      "best_score": 3,
+      "generations": 3,
+      "best_fitness": 4.1
+    },
+    {
+      "date": "2026-04-16 22:02",
+      "best_score": 0,
+      "generations": 3,
+      "best_fitness": 2.4
+    },
+    {
+      "date": "2026-04-16 22:02",
+      "best_score": 0,
+      "generations": 3,
+      "best_fitness": 2.4
+    },
+    {
+      "date": "2026-04-16 22:30",
+      "best_score": 3,
+      "generations": 3,
+      "best_fitness": 43.0
+    },
+    {
+      "date": "2026-04-16 22:32",
+      "best_score": 10,
+      "generations": 3,
+      "best_fitness": 129.3
+    },
+    {
+      "date": "2026-04-16 22:32",
+      "best_score": 10,
+      "generations": 3,
+      "best_fitness": 129.3
+    },
+    {
+      "date": "2026-04-16 22:34",
+      "best_score": 0,
+      "generations": 1,
+      "best_fitness": 5.1
+    },
+    {
+      "date": "2026-05-06 21:14",
+      "best_score": 38,
+      "generations": 2,
+      "best_fitness": 480.3
+    }
+  ]
+}
